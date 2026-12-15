@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffbf1">
+<title>Solagotchi — Your wallet’s best friend</title>
+<meta name="description" content="Meet Pip, a pet gecko on your Android home screen who reacts to your Solana portfolio. Find out which tokens moved it, play games and grow together.">
+<link rel="canonical" href="https://rrollan.github.io/solagotchi-site/">
+<meta property="og:title" content="Solagotchi — Your wallet’s best friend">
+<meta property="og:description" content="Pip reacts to your Solana wallet right on your Android home screen.">
+<meta property="og:url" content="https://rrollan.github.io/solagotchi-site/">
+<meta property="og:image" content="https://rrollan.github.io/solagotchi-site/site/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/story-0.webp">
+<link rel="preload" href="site/fredoka.woff2" as="font" crossorigin>
+<link rel="preload" href="site/nunito.woff2" as="font" crossorigin>
+<link rel="stylesheet" href="site/main.css">
+<script src="site/app.js" defer></script>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+ <linearGradient id="solcolors" x1="1" x2=".12" y1="0" y2="1"><stop stop-color="#00ffa3"/><stop offset=".44" stop-color="#36cbf0"/><stop offset=".97" stop-color="#be42ff"/></linearGradient>
+ <symbol id="sol" viewBox="0 0 32 28"><path fill="url(#solcolors)" d="M6.6 1Q7 0 8.5 0H31Q33 0 31 2L26 7H1Q-1 7 1 5.6ZM1 10.5H25Q26 10.5 27 11.5L31.4 16Q33 17.5 31 17.5H7Q6 17.5 5.3 16.7L.4 11.8Q-.6 10.5 1 10.5M6.6 22Q7 21 8.5 21H31Q33 21 31 23L26 28H1Q-1 28 1 26.6Z"/></symbol>
+ <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.59.11.8-.26.8-.57v-2.2c-3.28.71-3.97-1.39-3.97-1.39-.54-1.36-1.31-1.72-1.31-1.72-1.08-.74.08-.72.08-.72 1.18.08 1.81 1.21 1.81 1.21 1.06 1.81 2.76 1.29 3.43.99.1-.76.4-1.29.75-1.58-2.62-.3-5.37-1.31-5.37-5.84 0-1.29.46-2.35 1.21-3.17-.12-.3-.52-1.5.12-3.13 0 0 .99-.32 3.24 1.21a11.4 11.4 0 0 1 5.9 0c2.25-1.53 3.24-1.21 3.24-1.21.64 1.63.24 2.83.12 3.13.75.82 1.21 1.88 1.21 3.17 0 4.54-2.76 5.53-5.39 5.82.43.37.8 1.08.8 2.18v3.25c0 .32.22.69.81.57A11.7 11.7 0 0 0 12 .6"/></symbol>
+ <symbol id="android" viewBox="0 0 30 24"><path d="m8.3 7-3-5m16.4 5 3-5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path fill="currentColor" fill-rule="evenodd" d="M.5 19a14.5 14.5 0 0 1 29 0H.5ZM8.4 11.3a1.5 1.5 0 1 0 .01 3 1.5 1.5 0 0 0-.01-3m13.2 0a1.5 1.5 0 1 0 .01 3 1.5 1.5 0 0 0-.01-3"/></symbol>
+ <symbol id="external" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="spark" viewBox="0 0 44 44"><path fill="currentColor" d="M19.8 2Q22-2 24 2C27 15 29 16 41 20Q46 22 41 24C29 27 27 29 24 42Q22 46 20 42C17 29 14 27 2 24Q-2 22 2 20C14 16 17 15 19.8 2Z"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.6Q6 1.6 9 3L21 10.3Q23.7 12 21 13.8L9 21Q6 22.4 6 19.4Z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap topbar">
+ <a class="brand" href="#top" aria-label="Solagotchi home"><img src="site/story-0.webp" alt="">Solagotchi</a>
+ <nav id="nav" aria-label="Main navigation"><a href="#top" class="active">Meet Pip</a><a href="#wallet">How it works</a><a href="#playtime">Playtime</a><a href="#faq">FAQ</a></nav>
+ <a class="github button" href="https://github.com/Rrollan/solagotchi-seeker"><svg><use href="#github"/></svg>GitHub<svg class="arrow"><use href="#external"/></svg></a>
+ <button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="hero-title">
+ <div class="pitch">
+  <div class="built"><span><svg><use href="#sol"/></svg></span>Built on Solana</div>
+  <h1 id="hero-title">Your wallet’s<br><em>best friend.<svg viewBox="0 0 270 31" aria-hidden="true"><path d="M6 22Q102 -2 262 15" fill="none" stroke="#ffbf19" stroke-width="12" stroke-linecap="round"/></svg></em></h1>
+  <p>Meet Pip, a pet gecko who reacts to your Solana portfolio right on your Android home screen.</p>
+  <div class="actions">
+   <a class="button purple" href="https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk"><svg><use href="#android"/></svg>Download APK</a>
+   <a class="button watch" href="site/tour.mp4"><svg><use href="#play"/></svg>Watch demo</a>
+  </div>
+  <div class="version">Android 8.0+ <span>·</span> v1.6.0 <span>·</span> 48 MB</div>
+ </div>
+ <div class="world">
+  <svg class="sky" viewBox="0 0 660 586" aria-hidden="true">
+   <defs>
+    <linearGradient id="cloud" x1=".25" x2=".6" y1="0" y2="1"><stop stop-color="#e7ddff"/><stop offset="1" stop-color="#cebeff"/></linearGradient>
+    <path id="isle" d="M101 420C23 352 43 192 159 104 229 51 269 65 349 55 446 42 530 64 567 149 620 276 574 421 475 472 391 516 180 494 101 420Z"/>
+    <clipPath id="inside"><use href="#isle"/></clipPath>
+    <pattern id="dotted" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><circle cx="4" cy="4" r="2.4" fill="#9575fc" opacity=".35"/></pattern>
+   </defs>
+   <use href="#isle" fill="url(#cloud)"/>
+   <g clip-path="url(#inside)">
+    <path d="M37 355Q195 473 324 380T618 324V564H37Z" fill="#b7a1ff" opacity=".48"/>
+    <circle cx="492" cy="435" r="142" fill="url(#dotted)"/>
+    <circle cx="92" cy="200" r="77" fill="url(#dotted)"/>
+    <path class="chart-stroke" d="M23 330 107 301 139 313 212 253 278 307 330 232 376 270 440 217 488 242 575 153 614 178" stroke="#fff" fill="none" stroke-width="11" opacity=".58" stroke-linejoin="round" stroke-linecap="round"/>
+    <use href="#spark" x="436" y="149" width="34" height="34" color="#fff"/>
+    <use href="#spark" x="133" y="336" width="27" height="27" color="#fff"/>
+   </g>
+   <path d="M126 260Q82 222 42 244T114 348" stroke="#9c7bea" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 10" fill="none"/>
+   <path d="M422 74C465 40 591 33 595 101Q598 121 561 152" fill="none" stroke="#9973f2" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 10"/>
+   <g fill="none" stroke="#302149" stroke-width="7" stroke-linecap="round"><path d="m189 63-17-19m32 15-6-25m-21 45-26-6"/></g>
+  </svg>
+  <button id="pet" type="button" aria-label="Play with Pip. Tap for a jump, wink or tail flick."><img src="site/pip.webp" fetchpriority="high" alt=""><canvas id="pip" aria-hidden="true"></canvas></button>
+  <div class="decor">
+   <button type="button" aria-label="Flip the Solana coin" class="float coin"><svg viewBox="0 0 136 142">
+    <defs>
+     <linearGradient id="rim" x2=".65" y2="1"><stop stop-color="#fffda3"/><stop offset=".32" stop-color="#ffdf32"/><stop offset="1" stop-color="#ff9405"/></linearGradient>
+     <linearGradient id="gold" x2="1" y2=".15"><stop stop-color="#feae07"/><stop offset=".37" stop-color="#ffc719"/><stop offset=".7" stop-color="#ff8800"/><stop offset="1" stop-color="#ffbb13"/></linearGradient>
+     <linearGradient id="core" x2=".3" y2="1"><stop stop-color="#514076"/><stop offset="1" stop-color="#150930"/></linearGradient>
+    </defs>
+    <g transform="rotate(25 68 71)"><rect x="21" y="10" width="100" height="118" rx="49" fill="url(#gold)"/><ellipse cx="79" cy="69" rx="49" ry="59" fill="url(#gold)"/>
+    <ellipse cx="64" cy="68" rx="52" ry="60" fill="url(#rim)"/>
+    <ellipse cx="63" cy="68" rx="43" ry="51" fill="#ff8e00"/>
+    <ellipse cx="64" cy="70" rx="42" ry="49" fill="url(#core)" stroke="#ffe85e" stroke-width="2"/>
+    <path d="M20 54Q22 30 45 17" stroke="white" stroke-width="5" stroke-linecap="round" fill="none" opacity=".9"/>
+    <use href="#sol" x="34" y="41" width="60" height="56"/></g>
+   </svg></button>
+   <button class="float heart" type="button" aria-label="Send Pip some love"><img alt="" src="site/toy-1.webp"></button>
+   <button class="float quote" type="button" aria-label="Try the interactive wallet widget"><svg viewBox="0 0 48 42"><path d="m4 34 14-15 9 7 16-19M29 7h14v14" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>+12.4%</button>
+   <svg class="shimmer s1"><use href="#spark"/></svg><svg class="shimmer s2"><use href="#spark"/></svg><svg class="shimmer s3"><use href="#spark"/></svg><svg class="shimmer s4"><use href="#spark"/></svg>
+   <div aria-hidden="true" class="tap"><span>Tap me!</span><svg viewBox="0 0 90 56"><path d="M84 48Q37 53 11 9m1 25L9 6l26 6" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+  </div>
+ </div>
+</section>
+<div class="ribbon" aria-hidden="true"><div class="belt">
+ <div><i class="mini m1"></i>Live widgets<svg><use href="#spark"/></svg><i class="mini m2"></i>Wallet moods<svg><use href="#spark"/></svg><i class="mini m3"></i>Mini games<svg><use href="#spark"/></svg><i class="mini m4"></i>Daily drops<svg><use href="#spark"/></svg><i class="mini m5"></i>Pet growth<svg><use href="#spark"/></svg></div>
+</div></div>
+
+<section class="wrap wallet zone" id="wallet">
+ <div class="device-stage" data-shot="0">
+  <div class="device">
+   <img id="display" width="632" height="1404" src="site/home.webp" alt="Solagotchi’s Android home screen with Pip and a 24-hour portfolio chart" loading="lazy">
+  </div>
+  <span class="snap"><img src="site/widget.webp" alt="Pip under an umbrella on the Android widget" width="754" height="467" loading="lazy"></span>
+  <svg class="shimmer s1"><use href="#spark"/></svg><svg class="shimmer s2"><use href="#spark"/></svg>
+ </div>
+ <div class="notes"><span class="eyebrow">How it works</span>
+ <h2>One glance.<br><em>One little gecko.</em></h2>
+ <div class="choices">
+  <button class="choice picked" aria-expanded="true" data-screen="home" data-alt="Demo wallet with a daily chart and an animated Pip"><img class="toy" alt="" src="site/toy-1.webp"><span>Check the mood<small>Pin Pip to your home screen. If your portfolio dips, he grabs an umbrella. Tap the chart to see your day.</small></span></button>
+  <button class="choice" aria-expanded="false" data-screen="impact" data-alt="24-hour price impact for JUP, SOL, BONK and SKR"><img class="toy" alt="" src="site/toy-4.webp"><span>See what moved<small>In this demo, SOL is the biggest holding, but JUP explains $25.87 of the $50.27 drop. See each token’s impact at today’s quantities.</small></span></button>
+  <button class="choice" aria-expanded="false" data-screen="signed" data-alt="An empty external test wallet with a verified message and headphones unlocked"><img class="toy" alt="" src="site/toy-3.webp"><span>Connect your wallet<small>Choose a Solana account with Mobile Wallet Adapter. Sign a message to unlock DJ headphones for Pip. An empty account works.</small></span></button>
+ </div>
+ <p class="credit">Demo holdings · <a href="https://www.coingecko.com/">Price data by CoinGecko</a></p>
+ </div>
+</section>
+
+<section id="playground" class="wrap sandbox zone" aria-labelledby="lab-title">
+ <div class="lab-copy">
+  <span class="eyebrow">Widget playground</span>
+  <h2 id="lab-title">Move the market.<br><em>Watch Pip react.</em></h2>
+  <p>Drag the sample chart to change Pip’s mood. Tap the orange to give him a snack.</p>
+ </div>
+ <div class="lab" data-sky="sun">
+  <div class="counter"><span>Demo wallet · 24h</span><output id="change" for="market">+12.4%</output></div>
+  <button id="portrait" aria-label="Give Pip an orange"><canvas width="410" height="410" id="postcard"></canvas><img class="snack" src="site/toy-0.webp" alt=""></button>
+  <div class="graph">
+   <svg viewBox="0 0 500 134" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70h500" stroke="currentColor" stroke-dasharray="5 9" opacity=".32" stroke-width="2"/>
+    <path class="track-line" d="" stroke="currentColor" fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".3"/>
+    <path class="trail" d="" stroke="currentColor" fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+   </svg>
+   <i id="knob"></i>
+   <input id="market" type="range" min="0" max="100" step="1" value="100" aria-label="Demo market move, from a dip to a rally">
+  </div>
+  <div class="presets"><button data-move="0">Dip</button><button data-move="50">Steady</button><button data-move="100">Rally</button></div>
+ </div>
+</section>
+<section class="playtime zone" id="playtime">
+ <div class="melt" aria-hidden="true"></div>
+ <div class="wrap">
+  <span class="eyebrow">Playtime</span>
+  <h2>The market moves.<br><em>Pip grows with you.</em></h2>
+  <div class="games">
+   <button class="game sea" data-clip="rush"><img class="game-toy toy" loading="lazy" alt="" src="site/toy-2.webp"><span class="game-label">Cove Rush</span><span class="desc">Dodge crates and scoop up coins.</span><span class="preview"><svg><use href="#play"/></svg>See gameplay</span><img loading="lazy" src="site/rush.webp" alt="Pip on a sunny seaside boardwalk" width="396" height="880"></button>
+   <button class="game night" data-clip="stars"><img class="game-toy toy" loading="lazy" alt="" src="site/toy-6.webp"><span class="game-label">Star Catch</span><span class="desc">Tilt your phone to catch a day of price moves.</span><span class="preview"><svg><use href="#play"/></svg>See gameplay</span><img loading="lazy" src="site/stars.webp" alt="Stars over Pip’s lagoon at night" width="396" height="880"></button>
+   <button class="game sun" data-clip="pack"><img class="game-toy toy" loading="lazy" alt="" src="site/toy-8.webp"><span class="game-label">Daily drop</span><span class="desc">Finish three quests to open a pack.</span><span class="preview"><svg><use href="#play"/></svg>Open a pack</span><img loading="lazy" src="site/pack.webp" alt="A collectible Daily Drop pack" width="396" height="880"></button>
+  </div>
+  <div class="growth">
+   <div><h3>Four stages. One Pip.</h3><p>Feed him, pet him and play to earn XP. A dip can change his mood, but he keeps every level.</p></div>
+   <div class="family">
+    <figure><img src="site/age0.webp" alt="" loading="lazy"><figcaption>Hatchling<small>0 XP</small></figcaption></figure>
+    <figure><img src="site/age1.webp" alt="" loading="lazy"><figcaption>Seeker<small>25 XP</small></figcaption></figure>
+    <figure><img src="site/age2.webp" alt="" loading="lazy"><figcaption>Scout<small>100 XP</small></figcaption></figure>
+    <figure><img src="site/age3.webp" alt="" loading="lazy"><figcaption>Guardian<small>300 XP</small></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="wrap faq zone" id="faq">
+ <div><span class="eyebrow">FAQ</span><h2>Curious<br>about <em>Pip?</em></h2><img class="curious" loading="lazy" width="300" height="300" src="site/story-7.webp" alt="Pip peering through a magnifying glass"></div>
+ <div class="answers">
+  <details open><summary>Do I need a Solana wallet?</summary><p>You can start with sample holdings and real market prices. To view your own balances, choose Connect wallet and approve access in a compatible mobile wallet. You never need to enter a seed phrase in Solagotchi.</p></details>
+  <details><summary>How do I install Solagotchi?</summary><p>On Android 8 or later, download the <a href="https://github.com/Rrollan/solagotchi-seeker/releases/tag/v1.6.0">signed APK from our GitHub release</a>. Open the file and follow Android’s installation prompts. To add the widget, open Home → ⋯ → Widgets → Wallet → Add widget.</p></details>
+  <details><summary>What does signing do?</summary><p>The DJ headphones challenge asks you to sign a one-time message. Solagotchi checks the signature on your device. The challenge sends no funds. Transfers are a separate action that can move real funds. <a href="https://github.com/Rrollan/solagotchi-seeker/blob/main/docs/WALLET.md">See the wallet walkthrough.</a></p></details>
+  <details><summary>How does Pip calculate the daily move?</summary><p>We use <a href="https://www.coingecko.com/">CoinGecko</a> prices to estimate how much your current holdings moved over 24 hours. This estimate excludes transfers and realized gains. We flag missing quotes. <a href="https://www.geckoterminal.com/">GeckoTerminal</a> supplies additional token prices and pool data.</p></details>
+  <details><summary>Can I use my regular Android phone?</summary><p>Yes. You can play and use the widget on Android 8 or later. SKR holders can get the Midnight look early. You can also unlock it by earning XP.</p></details>
+  <details><summary>Is this a production wallet?</summary><p>Solagotchi is a hackathon build. Its built-in wallet is experimental and hasn’t been independently audited. Try an empty test account. The demo shows Solana Mobile Fake Wallet on an Android emulator. <a href="https://github.com/Rrollan/solagotchi-seeker/blob/main/docs/VERIFICATION.md">Review the test results.</a></p></details>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">
+ <a class="brand" href="#top"><img loading="lazy" alt="" src="site/story-0.webp">Solagotchi</a>
+ <a href="https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk" class="button purple"><svg><use href="#android"/></svg>Download APK</a>
+ <div class="credits"><span>Built for <a href="https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data">Long Tail</a> · Seeker Mobile</span><a href="https://www.coingecko.com/">Price data by CoinGecko</a><a href="https://github.com/Rrollan/solagotchi-seeker">GitHub ↗</a><button id="motion" aria-pressed="false">Pause motion</button></div>
+</div></footer>
+<dialog id="screening" aria-labelledby="video-title">
+ <div class="dialog-top"><strong id="video-title">Meet Pip</strong><button aria-label="Close video" class="close">×</button></div>
+ <div class="film"><video controls playsinline preload="none"></video></div>
+ <p class="filmnote">Android 15 emulator · Solana Mobile Fake Wallet · <a href="https://www.coingecko.com/">Price data by CoinGecko</a></p>
+</dialog>
+</body></html>
