@@ -4,7 +4,7 @@
 
 [![Pip, your Solana wallet’s pet gecko](site/share.jpg)](https://rrollan.github.io/solagotchi-site/)
 
-Meet Pip in 3D, move a sample portfolio chart, preview the home screen widget [preview four growth stages](https://rrollan.github.io/solagotchi-site/#growth) and watch gameplay captured in the Android app. The website uses sample data. It does not connect to a wallet, make trades or require API keys.
+Meet Pip in 3D, move a sample portfolio chart, try the home screen widget, [preview four growth stages](https://rrollan.github.io/solagotchi-site/#growth) and watch gameplay captured in the Android app. The website uses sample data. It does not connect to a wallet, make trades or require API keys.
 
 ## Run locally
 
