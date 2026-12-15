@@ -53,11 +53,59 @@ function showMenu(open){
 menu.onclick=()=>showMenu(!nav.classList.contains('visible'))
 document.addEventListener('click',e=>{if(!menu.contains(e.target))showMenu(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && nav.classList.contains('visible')){showMenu(false);menu.focus()}})
+// Keep the Android download in reach after the main buttons leave the screen.
+const mast = $('.mast')
+const appActions = $('.actions')
+const sectionLinks = Array.from(nav.children).map(link=>[link, $(link.hash)])
 function markNav(){
-  for(const link of nav.children)link.classList.toggle('active',link.hash===(location.hash||'#top'))
+  const top = mast.getBoundingClientRect().bottom
+  const install = appActions.getBoundingClientRect().bottom < top
+  const line = Math.min(innerHeight*.38,top+145)
+  let current = sectionLinks[0][0]
+  for(const [link,section] of sectionLinks){
+    if(section.getBoundingClientRect().top<=line)current=link
+  }
+  mast.classList.toggle('pinned',scrollY>20)
+  mast.classList.toggle('install',install)
+  for(const [link] of sectionLinks){
+    if(link.classList.contains('active')===(link===current) && link.hasAttribute('aria-current')===(link===current))continue
+    link.classList.toggle('active',link===current)
+    if(link===current)link.setAttribute('aria-current','location')
+    else link.removeAttribute('aria-current')
+  }
 }
-addEventListener('hashchange', markNav)
+addEventListener('load',markNav)
 markNav()
+
+const steps = all('[data-step]')
+const stage = $('.stage')
+let age = 0
+function preview(next){
+  age = (next + steps.length) % steps.length
+  steps.forEach((step,index)=>{
+    step.setAttribute('aria-pressed',String(index===age))
+    step.classList.toggle('cleared',index<age)
+  })
+  const title = steps[age].querySelector('b').textContent
+  const xp = steps[age].querySelector('small').textContent
+  $('.rail i').style.transform='scaleX(' + age/(steps.length-1) + ')'
+  stage.dataset.age=String(age)
+  $('.rank').textContent=title
+  $('#level-status').textContent=title+', '+xp
+  const actor=$('.actor')
+  actor.getAnimations().forEach(a=>a.cancel())
+  fly(actor,[{transform:'scale(1.07,.84)'},{transform:'translateY(-7%) scale(.94,1.065)',offset:.38},{transform:'scale(1.04,.97)',offset:.72},{transform:'scale(1)'}],{duration:525,easing:'cubic-bezier(.21,.66,.32,1)'})
+}
+steps.forEach((step,i)=>{
+  step.onclick=()=>preview(i)
+  step.addEventListener('keydown',event=>{
+    if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return
+    event.preventDefault()
+    preview(({ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:steps.length-1})[event.key])
+    steps[age].focus({preventScroll:true})
+  })
+})
+stage.onclick=()=>preview(age+1)
 
 for(const btn of all('.choice')){
   btn.onclick=()=>{
@@ -235,6 +283,7 @@ function playScroll(){
   let scheduled=false
   function render(){
     scheduled=false
+    markNav()
     const h=innerHeight
     const loc=$('.hero').getBoundingClientRect()
     const phone=stage.getBoundingClientRect()
@@ -280,9 +329,9 @@ const enter=new IntersectionObserver(entries=>{
   for(const entry of entries){
     if(!entry.isIntersecting) continue
     const el=entry.target
-    const delay=el.matches('.game,figure')?Array.from(el.parentNode.children).indexOf(el)*86:0
+    const delay=el.matches('.game,[data-step]')?Array.from(el.parentNode.children).indexOf(el)*86:0
     fly(el,[{translate:'0 45px',scale:'.87',rotate:'-4deg',opacity:0},{translate:'0 -4px',scale:'1.02',rotate:'1.2deg',opacity:1,offset:.72},{translate:'0 0',scale:'1',rotate:'0deg',opacity:1}],{duration:690,delay,easing:'cubic-bezier(.26,.74,.17,1)',fill:'backwards'})
     enter.unobserve(el)
   }
 },{threshold:.15})
-all('.game,figure,.lab,.curious,.growth h3,.choice .toy').forEach(el=>enter.observe(el))
+all('.game,[data-step],.lab,.curious,.stage,.goodnight,.choice .toy').forEach(el=>enter.observe(el))

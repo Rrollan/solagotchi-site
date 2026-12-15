@@ -15,8 +15,8 @@
 <link rel="icon" href="site/story-0.webp">
 <link rel="preload" href="site/fredoka.woff2" as="font" crossorigin>
 <link rel="preload" href="site/nunito.woff2" as="font" crossorigin>
-<link rel="stylesheet" href="site/main.css">
-<script src="site/app.js" defer></script>
+<link rel="stylesheet" href="site/main.css?v=2">
+<script src="site/app.js?v=2" defer></script>
 </head>
 <body id="top">
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -31,12 +31,15 @@
  </defs>
 </svg>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap topbar">
+<header class="mast"><div class="wrap topbar">
  <a class="brand" href="#top" aria-label="Solagotchi home"><img src="site/story-0.webp" alt="">Solagotchi</a>
  <nav id="nav" aria-label="Main navigation"><a href="#top" class="active">Meet Pip</a><a href="#wallet">How it works</a><a href="#playtime">Playtime</a><a href="#faq">FAQ</a></nav>
+ <div class="gate">
  <a class="github button" href="https://github.com/Rrollan/solagotchi-seeker"><svg><use href="#github"/></svg>GitHub<svg class="arrow"><use href="#external"/></svg></a>
+ <a class="get button purple" href="https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk" aria-label="Download the Android APK"><svg><use href="#android"/></svg>Get APK</a>
+ </div>
  <button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
-</header>
+</div></header>
 <main id="main">
 <section class="wrap hero" aria-labelledby="hero-title">
  <div class="pitch">
@@ -105,11 +108,11 @@
   <svg class="shimmer s1"><use href="#spark"/></svg><svg class="shimmer s2"><use href="#spark"/></svg>
  </div>
  <div class="notes"><span class="eyebrow">How it works</span>
- <h2>One glance.<br><em>One little gecko.</em></h2>
+ <h2>What moved<br><em>your wallet?</em></h2>
  <div class="choices">
-  <button class="choice picked" aria-expanded="true" data-screen="home" data-alt="Demo wallet with a daily chart and an animated Pip"><img class="toy" alt="" src="site/toy-1.webp"><span>Check the mood<small>Pin Pip to your home screen. If your portfolio dips, he grabs an umbrella. Tap the chart to see your day.</small></span></button>
-  <button class="choice" aria-expanded="false" data-screen="impact" data-alt="24-hour price impact for JUP, SOL, BONK and SKR"><img class="toy" alt="" src="site/toy-4.webp"><span>See what moved<small>In this demo, SOL is the biggest holding, but JUP explains $25.87 of the $50.27 drop. See each token’s impact at today’s quantities.</small></span></button>
-  <button class="choice" aria-expanded="false" data-screen="signed" data-alt="An empty external test wallet with a verified message and headphones unlocked"><img class="toy" alt="" src="site/toy-3.webp"><span>Connect your wallet<small>Choose a Solana account with Mobile Wallet Adapter. Sign a message to unlock DJ headphones for Pip. An empty account works.</small></span></button>
+  <button class="choice picked" aria-expanded="true" data-screen="home" data-alt="Demo wallet with a daily chart and an animated Pip"><img class="toy" alt="" src="site/toy-1.webp"><span>Check Pip’s mood<small>When your portfolio dips, Pip grabs his umbrella. Tap the widget to see the last 24 hours.</small></span></button>
+  <button class="choice" aria-expanded="false" data-screen="impact" data-alt="24-hour price impact for JUP, SOL, BONK and SKR"><img class="toy" alt="" src="site/toy-4.webp"><span>Find the biggest mover<small>In this example, SOL is your largest holding. JUP accounts for $25.87 of the $50.27 drop. Tap Market to see each token’s impact.</small></span></button>
+  <button class="choice" aria-expanded="false" data-screen="signed" data-alt="An empty external test wallet with a verified message and headphones unlocked"><img class="toy" alt="" src="site/toy-3.webp"><span>Connect your wallet<small>Connect a Solana account through Mobile Wallet Adapter. Sign a message to unlock Pip’s headphones. An empty account works.</small></span></button>
  </div>
  <p class="credit">Demo holdings · <a href="https://www.coingecko.com/">Price data by CoinGecko</a></p>
  </div>
@@ -140,25 +143,43 @@
  <div class="melt" aria-hidden="true"></div>
  <div class="wrap">
   <span class="eyebrow">Playtime</span>
-  <h2>The market moves.<br><em>Pip grows with you.</em></h2>
+  <h2>Take a break<br><em>with Pip.</em></h2>
   <div class="games">
    <button class="game sea" data-clip="rush"><img class="game-toy toy" loading="lazy" alt="" src="site/toy-2.webp"><span class="game-label">Cove Rush</span><span class="desc">Dodge crates and scoop up coins.</span><span class="preview"><svg><use href="#play"/></svg>See gameplay</span><img loading="lazy" src="site/rush.webp" alt="Pip on a sunny seaside boardwalk" width="396" height="880"></button>
    <button class="game night" data-clip="stars"><img class="game-toy toy" loading="lazy" alt="" src="site/toy-6.webp"><span class="game-label">Star Catch</span><span class="desc">Tilt your phone to catch a day of price moves.</span><span class="preview"><svg><use href="#play"/></svg>See gameplay</span><img loading="lazy" src="site/stars.webp" alt="Stars over Pip’s lagoon at night" width="396" height="880"></button>
    <button class="game sun" data-clip="pack"><img class="game-toy toy" loading="lazy" alt="" src="site/toy-8.webp"><span class="game-label">Daily drop</span><span class="desc">Finish three quests to open a pack.</span><span class="preview"><svg><use href="#play"/></svg>Open a pack</span><img loading="lazy" src="site/pack.webp" alt="A collectible Daily Drop pack" width="396" height="880"></button>
   </div>
-  <div class="growth">
-   <div><h3>Four stages. One Pip.</h3><p>Feed him, pet him and play to earn XP. A dip can change his mood, but he keeps every level.</p></div>
-   <div class="family">
-    <figure><img src="site/age0.webp" alt="" loading="lazy"><figcaption>Hatchling<small>0 XP</small></figcaption></figure>
-    <figure><img src="site/age1.webp" alt="" loading="lazy"><figcaption>Seeker<small>25 XP</small></figcaption></figure>
-    <figure><img src="site/age2.webp" alt="" loading="lazy"><figcaption>Scout<small>100 XP</small></figcaption></figure>
-    <figure><img src="site/age3.webp" alt="" loading="lazy"><figcaption>Guardian<small>300 XP</small></figcaption></figure>
+  <section class="growth" id="growth" aria-labelledby="growth-title">
+   <div class="levels">
+    <span class="eyebrow">Growing up</span>
+    <h2 id="growth-title">Little steps.<br><em>Bigger Pip.</em></h2>
+    <p>Feed Pip, pet him and play to earn XP. Even on a red day, he keeps every level.</p>
+    <div class="path" role="group" aria-label="Preview Pip’s growth stages">
+     <div class="rail" aria-hidden="true"><i></i></div>
+     <button type="button" data-step="0" aria-pressed="true"><span><img loading="lazy" src="site/toy-0.webp" alt=""></span><b>Hatchling</b><small>0 XP</small></button>
+     <button type="button" data-step="1" aria-pressed="false"><span><img loading="lazy" src="site/toy-4.webp" alt=""></span><b>Seeker</b><small>25 XP</small></button>
+     <button type="button" data-step="2" aria-pressed="false"><span><img loading="lazy" src="site/toy-7.webp" alt=""></span><b>Scout</b><small>100 XP</small></button>
+     <button type="button" data-step="3" aria-pressed="false"><span><img loading="lazy" src="site/toy-6.webp" alt=""></span><b>Guardian</b><small>300 XP</small></button>
+    </div>
    </div>
-  </div>
+   <button class="stage" type="button" aria-label="Preview next growth stage" data-age="0">
+    <span class="orbit"></span>
+    <span class="ground"></span>
+    <span class="actor">
+     <img src="site/age0.webp" width="560" height="560" alt="" loading="lazy">
+     <img src="site/age1.webp" width="560" height="560" alt="" loading="lazy">
+     <img src="site/age2.webp" width="560" height="560" alt="" loading="lazy">
+     <img src="site/age3.webp" width="560" height="560" alt="" loading="lazy">
+    </span>
+    <svg class="glint"><use href="#spark"/></svg><svg class="glint"><use href="#spark"/></svg><svg class="glint"><use href="#spark"/></svg>
+    <span class="rank" aria-hidden="true">Hatchling</span>
+   </button>
+   <span class="a11y" role="status" id="level-status"></span>
+  </section>
  </div>
 </section>
 <section class="wrap faq zone" id="faq">
- <div><span class="eyebrow">FAQ</span><h2>Curious<br>about <em>Pip?</em></h2><img class="curious" loading="lazy" width="300" height="300" src="site/story-7.webp" alt="Pip peering through a magnifying glass"></div>
+ <div><span class="eyebrow">FAQ</span><h2>Curious<br>about <em>Pip?</em></h2><img class="curious" fetchpriority="low" width="300" height="300" src="site/story-7.webp" alt="Pip peering through a magnifying glass"></div>
  <div class="answers">
   <details open><summary>Do I need a Solana wallet?</summary><p>You can start with sample holdings and real market prices. To view your own balances, choose Connect wallet and approve access in a compatible mobile wallet. You never need to enter a seed phrase in Solagotchi.</p></details>
   <details><summary>How do I install Solagotchi?</summary><p>On Android 8 or later, download the <a href="https://github.com/Rrollan/solagotchi-seeker/releases/tag/v1.6.0">signed APK from our GitHub release</a>. Open the file and follow Android’s installation prompts. To add the widget, open Home → ⋯ → Widgets → Wallet → Add widget.</p></details>
@@ -169,9 +190,20 @@
  </div>
 </section>
 </main>
-<footer><div class="wrap">
- <a class="brand" href="#top"><img loading="lazy" alt="" src="site/story-0.webp">Solagotchi</a>
- <a href="https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk" class="button purple"><svg><use href="#android"/></svg>Download APK</a>
+<footer id="download"><div class="wrap">
+ <div class="invite">
+  <div class="goodnight">
+   <img fetchpriority="low" src="site/moon.webp" width="502" height="502" alt="Pip lounging on a crescent moon">
+   <svg><use href="#spark"/></svg><svg><use href="#spark"/></svg>
+  </div>
+  <div>
+   <h2>Bring Pip home.</h2>
+   <p>Start with a sample portfolio. No wallet needed.</p>
+   <a href="https://github.com/Rrollan/solagotchi-seeker/releases/download/v1.6.0/Solagotchi-1.6.0.apk" class="button purple"><svg><use href="#android"/></svg>Download APK</a>
+   <small>Android 8.0+ · v1.6.0 · 48 MB</small>
+  </div>
+  <figure class="qr"><img src="site/android.png" alt="QR code for opening this download section on your Android phone" width="333" height="333" fetchpriority="low"><figcaption>Scan to open on Android</figcaption></figure>
+ </div>
  <div class="credits"><span>Built for <a href="https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data">Long Tail</a> · Seeker Mobile</span><a href="https://www.coingecko.com/">Price data by CoinGecko</a><a href="https://github.com/Rrollan/solagotchi-seeker">GitHub ↗</a><button id="motion" aria-pressed="false">Pause motion</button></div>
 </div></footer>
 <dialog id="screening" aria-labelledby="video-title">

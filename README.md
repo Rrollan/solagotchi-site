@@ -4,7 +4,7 @@
 
 [![Pip, your Solana wallet’s pet gecko](site/share.jpg)](https://rrollan.github.io/solagotchi-site/)
 
-Meet Pip in 3D, move a sample portfolio chart, preview the home screen widget and watch gameplay captured in the Android app. The website uses sample data. It does not connect to a wallet, make trades or require API keys.
+Meet Pip in 3D, move a sample portfolio chart, preview the home screen widget [preview four growth stages](https://rrollan.github.io/solagotchi-site/#growth) and watch gameplay captured in the Android app. The website uses sample data. It does not connect to a wallet, make trades or require API keys.
 
 ## Run locally
 
@@ -12,7 +12,7 @@ From this repository’s root, run `python3 -m http.server 8080 --bind 127.0.0.1
 
 ## Make changes
 
-- Edit `index.html` for page content, app version and APK links.
+- Edit `index.html` for page content, app version and APK links. The [QR code](site/android.png) opens the [download section](https://rrollan.github.io/solagotchi-site/#download) so it stays valid across releases.
 - Edit `site/main.css` and `site/app.js` for styles, responsive layouts and interactions.
 - See [Pip on the web](site/motion/README.md) to rebuild the optional 3D animation. A static portrait is available when WebGL is unavailable or motion is reduced.
 - Verify mobile and desktop layouts, the video player and the download links before publishing. Push to `main` to deploy the root directory through GitHub Pages.
